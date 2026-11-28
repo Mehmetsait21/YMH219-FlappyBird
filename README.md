@@ -38,8 +38,15 @@ Nesne Tabanlı Programlama (YMH 219) dersi ek uygulama ödevi olarak geliştiril
 - Menüden Yeni Oyun, Duraklat ve yardım
 
 ## Ekran Görüntüleri
-![Oyun sırasında](screenshots/1.png)
-![Game Over](screenshots/2.png)
+
+### Başlangıç Ekranı
+![Başlangıç ekranı](screenshots/1.png)
+
+### Oyun Sırasında
+![Oyun sırasında](screenshots/2.png)
+
+### Game Over
+![Game Over ekranı](screenshots/3.png)
 
 ## Proje Yapısı
 - `Kus.cs` — Oyuncu (konum, dikey hız, zıplama, yer çekimi)
